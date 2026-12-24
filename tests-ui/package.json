@@ -1,0 +1,3 @@
+{ "name": "ielts-odyssey-ui-tests", "private": true, "version": "1.0.0",
+  "scripts": { "test": "node ui.test.js" },
+  "dependencies": { "@babel/standalone": "7.26.0", "jsdom": "^24.0.0", "react": "18.3.1", "react-dom": "18.3.1" } }
